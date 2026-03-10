@@ -1,0 +1,160 @@
+*{
+    font-family: 'Roboto', sans-serif;
+
+/* Header */
+}
+.header{
+    background-color: #1f2937;
+    display: flex;
+    align-items: center;
+}
+.txtheader{
+    color: white;
+    margin-right: auto;
+    margin-left: 50px;
+    font-size: 24px;
+    align-self: flex-start;
+}
+.txtlinks{
+    color: white;
+    max-width: 200px;
+    margin: auto;
+    gap: 15px;
+}
+.divlink{
+    margin-right: 50px;
+}
+
+/* Hero */
+.hero{
+    background-color: #1f2937;
+    display: flex;
+}
+.heromain{
+    color: #f9faf8;
+    font-size: 48px;
+    font-weight: 900;
+    margin-left: 50px;
+    margin-bottom: 3px;
+    max-width: 600px;
+}
+.herosub{
+    color: #e5e7eb;
+    font-size: 18px;
+    margin-left: 50px;
+    margin-top: 1px;
+    margin-bottom: 3px;
+    max-width: 600px;
+}
+.signbutton{
+    background-color: #3882f6;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-left: 50px;
+    padding: 10px;
+    margin-top: 2px;
+    margin-bottom: 50px;
+    color: white;
+}
+.placeholder{
+    background-color: darkgrey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: 50px;
+}
+.txthero{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/* Information */
+.information{
+    display: flex;
+    justify-content: center;
+}
+.information .title{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+.div-frames{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    margin-left: auto;
+}
+.frames .frame{
+    min-height: 200px;
+    border: 5px solid #3882f6;
+    margin-left: 0px;
+    margin-right: 40px;
+    border-radius: 15px;
+}
+.frames .txtframe{
+    margin-left: 0px;
+    max-width: 250px;
+}
+.frames{
+    max-width: 260px;
+    min-width: 260px;
+}
+
+/* Quote */
+.quote{
+    background-color: #e5e7eb;
+    flex: 1;
+}
+.txtquote{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    max-width: 700px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.thorass{
+    display: flex;
+}
+.thor{
+    margin-left: auto;
+    margin-right: 400px;
+}
+
+/* Action */
+.action{
+    margin-top: 50px;
+    background-color: #3882f6;
+    color: white;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex: 1;
+}
+.txtaction{
+    padding: 20px;
+}
+.h3action{
+    margin: 0px;
+    margin-top: 20px;
+}
+.txtaction h5{
+    margin: 0px;
+    margin-bottom: 20px;
+}
+.actionbutton{
+    border: 3px solid white;
+    background-color: #3882f6;
+    color: white;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    margin-left: auto;
+    margin-right: 30px;
+}

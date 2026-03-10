@@ -1,1 +1,1 @@
-# top-landingpage-exercise
+This is an exercise from TOP (The Project Odin), where I have to create a landing page.
